@@ -26,11 +26,13 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
 
-<!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Deskripsi Singkat:** Fitur ini memungkinkan seluruh civitas akademika DTETI untuk melaporkan barang yang hilang atau ditemukan
+* **Target Pengguna Utama:** Mahasiswa, Dosen, dan Tendik DTETI
+* **Value Proposition**: Mengurangi limbah dikarenakan barang hilang yang tidak ditemukan
+* **Diajukan oleh:** 541867
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
